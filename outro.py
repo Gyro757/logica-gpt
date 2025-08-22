@@ -5,7 +5,6 @@ for i in range(num_alunos):
     print(f"Aluno {i+1}")
     nome = input("Nome do aluno: ")
 
-    # Pega as 3 notas sem usar lista e append
     nota1 = float(input(f"Digite a 1ª nota de {nome}: "))
     nota2 = float(input(f"Digite a 2ª nota de {nome}: "))
     nota3 = float(input(f"Digite a 3ª nota de {nome}: "))
@@ -25,4 +24,5 @@ for i in range(num_alunos):
 
 media_geral = soma_medias / num_alunos
 print("=== RESULTADO FINAL DA TURMA ===")
+
 print(f"Média geral da turma: {media_geral:.2f}")
